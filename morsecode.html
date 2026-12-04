@@ -132,7 +132,11 @@
     .letter-number {
       display: inline-block;
 
-      background: linear-gradient(#a9142b, #840c1f);
+      background: linear-gradient(
+        #a9142b,
+        #840c1f
+      );
+
       color: white;
 
       border: 2px solid #d7a62e;
@@ -148,7 +152,6 @@
     }
 
     .video-wrap {
-      position: relative;
       width: 100%;
       overflow: hidden;
 
@@ -319,24 +322,31 @@
         <strong>6 geheime morsesignalen</strong>.
         <br><br>
 
-        Bekijk ze één voor één en gebruik
-        het morsecode-alfabet uit de envelop
-        om iedere letter te ontcijferen.
+        Bekijk én beluister ze één voor één.
+        Gebruik daarna het morsecode-alfabet
+        uit de envelop om iedere letter te ontcijferen.
       </p>
 
       <div class="warning">
         ⚠️ BELANGRIJK
         <br><br>
 
+        Kort signaal = PUNT
+        <br>
+        Lang signaal = STREEP
+        <br><br>
+
         Begin bij LETTER 1 en werk
         in de juiste volgorde naar LETTER 6.
         <br><br>
 
-        Schrijf na iedere video precies één letter op.
+        Schrijf na ieder signaal precies één letter op.
       </div>
 
     </section>
 
+
+    <!-- LETTER 1 -->
 
     <section class="video-card">
 
@@ -349,10 +359,10 @@
           id="video1"
           playsinline
           webkit-playsinline
-          preload="auto"
+          preload="metadata"
           disablepictureinpicture
         >
-          <source src="morse-letter-1.mp4" type="video/mp4">
+          <source src="morse-letter-1-synchroon.mp4" type="video/mp4">
         </video>
       </div>
 
@@ -372,6 +382,8 @@
     <div class="divider"></div>
 
 
+    <!-- LETTER 2 -->
+
     <section class="video-card">
 
       <div class="letter-number">
@@ -383,10 +395,10 @@
           id="video2"
           playsinline
           webkit-playsinline
-          preload="auto"
+          preload="metadata"
           disablepictureinpicture
         >
-          <source src="morse-letter-2.mp4" type="video/mp4">
+          <source src="morse-letter-2-synchroon.mp4" type="video/mp4">
         </video>
       </div>
 
@@ -406,6 +418,8 @@
     <div class="divider"></div>
 
 
+    <!-- LETTER 3 -->
+
     <section class="video-card">
 
       <div class="letter-number">
@@ -417,10 +431,10 @@
           id="video3"
           playsinline
           webkit-playsinline
-          preload="auto"
+          preload="metadata"
           disablepictureinpicture
         >
-          <source src="morse-letter-3.mp4" type="video/mp4">
+          <source src="morse-letter-3-synchroon.mp4" type="video/mp4">
         </video>
       </div>
 
@@ -440,6 +454,8 @@
     <div class="divider"></div>
 
 
+    <!-- LETTER 4 -->
+
     <section class="video-card">
 
       <div class="letter-number">
@@ -451,10 +467,10 @@
           id="video4"
           playsinline
           webkit-playsinline
-          preload="auto"
+          preload="metadata"
           disablepictureinpicture
         >
-          <source src="morse-letter-4.mp4" type="video/mp4">
+          <source src="morse-letter-4-synchroon.mp4" type="video/mp4">
         </video>
       </div>
 
@@ -474,6 +490,8 @@
     <div class="divider"></div>
 
 
+    <!-- LETTER 5 -->
+
     <section class="video-card">
 
       <div class="letter-number">
@@ -485,10 +503,10 @@
           id="video5"
           playsinline
           webkit-playsinline
-          preload="auto"
+          preload="metadata"
           disablepictureinpicture
         >
-          <source src="morse-letter-5.mp4" type="video/mp4">
+          <source src="morse-letter-5-synchroon.mp4" type="video/mp4">
         </video>
       </div>
 
@@ -508,6 +526,8 @@
     <div class="divider"></div>
 
 
+    <!-- LETTER 6 -->
+
     <section class="video-card">
 
       <div class="letter-number">
@@ -519,10 +539,10 @@
           id="video6"
           playsinline
           webkit-playsinline
-          preload="auto"
+          preload="metadata"
           disablepictureinpicture
         >
-          <source src="morse-letter-6.mp4" type="video/mp4">
+          <source src="morse-letter-6-synchroon.mp4" type="video/mp4">
         </video>
       </div>
 
@@ -539,6 +559,8 @@
 
     </section>
 
+
+    <!-- EINDE -->
 
     <section class="final-card">
 
@@ -584,20 +606,25 @@
       const videos = document.querySelectorAll("video");
       const buttons = document.querySelectorAll(".play-button");
 
+      /*
+        Stop eerst alle andere video's.
+      */
       videos.forEach(function(video) {
         video.pause();
+        video.currentTime = 0;
       });
 
-      buttons.forEach(function(btn) {
+      /*
+        Zet alle knoppen terug naar hun normale status.
+      */
+      buttons.forEach(function(btn, index) {
         btn.classList.remove("playing");
-
-        const number = btn.innerText.match(/\d+/);
-
-        if (number) {
-          btn.innerText = "▶ SPEEL SIGNAAL " + number[0];
-        }
+        btn.innerText = "▶ SPEEL SIGNAAL " + (index + 1);
       });
 
+      /*
+        Start het gekozen signaal vanaf het begin.
+      */
       const video = document.getElementById(videoId);
 
       video.currentTime = 0;
@@ -605,14 +632,26 @@
       button.classList.add("playing");
       button.innerText = "🔦 SIGNAAL SPEELT...";
 
-      video.play();
+      const playPromise = video.play();
 
+      if (playPromise !== undefined) {
+        playPromise.catch(function() {
+          button.classList.remove("playing");
+          button.innerText = "▶ SPEEL SIGNAAL";
+        });
+      }
+
+      /*
+        Na afloop verandert de knop in OPNIEUW.
+      */
       video.onended = function() {
 
         const number = videoId.replace("video", "");
 
         button.classList.remove("playing");
-        button.innerText = "↻ SPEEL SIGNAAL " + number + " OPNIEUW";
+
+        button.innerText =
+          "↻ SPEEL SIGNAAL " + number + " OPNIEUW";
       };
     }
   </script>
