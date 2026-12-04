@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Morsecode Mystery - De Grote Sinterklaas Quiz</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Georgia, "Times New Roman", serif;
+      color: #4a2118;
+
+      background:
+        linear-gradient(
+          rgba(2, 12, 28, 0.30),
+          rgba(2, 12, 28, 0.55)
+        ),
+        url("start-zolder.png") center center / cover no-repeat fixed;
+
+      padding: 14px;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 650px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .top {
+      color: #ffd76a;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin: 10px 0 12px;
+      text-shadow: 0 2px 5px rgba(0,0,0,.8);
+    }
+
+    .title {
+      background: linear-gradient(
+        rgba(183,25,46,.97),
+        rgba(125,13,29,.97)
+      );
+
+      color: #fff7dd;
+      border: 3px solid #d9a62e;
+      border-radius: 20px;
+
+      padding: 17px 10px;
+
+      font-size: clamp(29px, 8vw, 46px);
+      line-height: 1.1;
+      font-weight: bold;
+
+      text-shadow: 0 3px 0 #5d0714;
+
+      box-shadow:
+        0 8px 24px rgba(0,0,0,.45),
+        inset 0 1px 0 rgba(255,255,255,.18);
+
+      margin-bottom: 16px;
+    }
+
+    .intro-card {
+      background:
+        linear-gradient(
+          rgba(255,244,210,.94),
+          rgba(244,215,154,.94)
+        );
+
+      border: 3px solid #d5a12b;
+      border-radius: 22px;
+
+      padding: 24px 17px;
+
+      box-shadow: 0 10px 28px rgba(0,0,0,.45);
+
+      margin-bottom: 18px;
+    }
+
+    .intro-icon {
+      font-size: 48px;
+      margin-bottom: 8px;
+    }
+
+    .intro-card h1 {
+      margin: 0 0 14px;
+
+      color: #8d1022;
+
+      font-size: clamp(25px, 7vw, 36px);
+      line-height: 1.15;
+    }
+
+    .intro-card p {
+      margin: 0;
+
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .warning {
+      margin-top: 17px;
+
+      padding: 13px;
+
+      background: rgba(141,16,34,.08);
+
+      border: 2px dashed #8d1022;
+      border-radius: 13px;
+
+      color: #7b1220;
+
+      font-size: 15px;
+      line-height: 1.4;
+      font-weight: bold;
+    }
+
+    .video-card {
+      background:
+        linear-gradient(
+          rgba(255,244,210,.96),
+          rgba(244,215,154,.96)
+        );
+
+      border: 3px solid #d5a12b;
+      border-radius: 22px;
+
+      padding: 17px;
+
+      box-shadow: 0 9px 24px rgba(0,0,0,.40);
+
+      margin-bottom: 20px;
+    }
+
+    .letter-number {
+      display: inline-block;
+
+      background: linear-gradient(
+        #a9142b,
+        #840c1f
+      );
+
+      color: white;
+
+      border: 2px solid #d7a62e;
+      border-radius: 999px;
+
+      padding: 8px 17px;
+
+      margin-bottom: 13px;
+
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    video {
+      display: block;
+
+      width: 100%;
+      height: auto;
+
+      border: 3px solid #102f59;
+      border-radius: 14px;
+
+      background: #000;
+
+      box-shadow: 0 5px 15px rgba(0,0,0,.25);
+    }
+
+    .instruction {
+      margin: 13px 4px 2px;
+
+      color: #4a2118;
+
+      font-size: 15px;
+      line-height: 1.4;
+      font-weight: bold;
+    }
+
+    .divider {
+      margin: 5px auto 20px;
+      width: 60%;
+      height: 2px;
+
+      background: linear-gradient(
+        to right,
+        transparent,
+        #d7a62e,
+        transparent
+      );
+    }
+
+    .final-card {
+      background: linear-gradient(
+        rgba(16,47,89,.97),
+        rgba(5,24,49,.97)
+      );
+
+      color: white;
+
+      border: 3px solid #d7a62e;
+      border-radius: 22px;
+
+      padding: 22px 17px;
+
+      margin: 6px 0 20px;
+
+      box-shadow: 0 10px 28px rgba(0,0,0,.45);
+    }
+
+    .final-card h2 {
+      margin: 0 0 12px;
+
+      color: #ffd76a;
+
+      font-size: 26px;
+    }
+
+    .final-card p {
+      margin: 0;
+
+      font-size: 17px;
+      line-height: 1.5;
+    }
+
+    .answer-boxes {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+
+      margin-top: 18px;
+    }
+
+    .answer-box {
+      width: 39px;
+      height: 45px;
+
+      background: #fff7dd;
+
+      border: 2px solid #d7a62e;
+      border-radius: 7px;
+
+      box-shadow: inset 0 0 7px rgba(0,0,0,.12);
+    }
+
+    .footer {
+      color: #f4d788;
+
+      margin: 17px 0 25px;
+
+      font-size: 12px;
+      letter-spacing: 1px;
+
+      text-shadow: 0 2px 5px rgba(0,0,0,.9);
+    }
+
+    @media (min-width: 700px) {
+      body {
+        padding: 25px;
+      }
+
+      .top {
+        font-size: 15px;
+        letter-spacing: 3px;
+      }
+
+      .intro-card {
+        padding: 30px 25px;
+      }
+
+      .video-card {
+        padding: 22px;
+      }
+
+      .instruction {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="page">
+
+    <div class="top">
+      DE GROTE SINTERKLAAS QUIZ
+    </div>
+
+    <div class="title">
+      🔦 MORSECODE<br>
+      MYSTERY 🔦
+    </div>
+
+    <section class="intro-card">
+
+      <div class="intro-icon">
+        🕵️
+      </div>
+
+      <h1>
+        De allerlaatste uitdaging
+      </h1>
+
+      <p>
+        Jullie zijn bijna bij de pakjes...
+        <br><br>
+
+        Hieronder staan
+        <strong>6 geheime morsesignalen</strong>.
+        <br><br>
+
+        Bekijk ze één voor één
+        en gebruik het morsecode-alfabet
+        uit de envelop om iedere letter te ontcijferen.
+      </p>
+
+      <div class="warning">
+        ⚠️ BELANGRIJK
+        <br><br>
+        Begin bij LETTER 1 en werk daarna
+        in de juiste volgorde naar LETTER 6.
+        <br><br>
+        Schrijf na iedere video precies één letter op.
+      </div>
+
+    </section>
+
+
+    <!-- LETTER 1 -->
+
+    <section class="video-card">
+
+      <div class="letter-number">
+        🔦 LETTER 1 VAN 6
+      </div>
+
+      <video
+        controls
+        playsinline
+        preload="metadata"
+      >
+        <source src="morse-letter-1.mp4" type="video/mp4">
+        Je browser kan deze video niet afspelen.
+      </video>
+
+      <div class="instruction">
+        Ontcijfer deze letter voordat je verdergaat.
+      </div>
+
+    </section>
+
+    <div class="divider"></div>
+
+
+    <!-- LETTER 2 -->
+
+    <section class="video-card">
+
+      <div class="letter-number">
+        🔦 LETTER 2 VAN 6
+      </div>
+
+      <video
+        controls
+        playsinline
+        preload="metadata"
+      >
+        <source src="morse-letter-2.mp4" type="video/mp4">
+        Je browser kan deze video niet afspelen.
+      </video>
+
+      <div class="instruction">
+        Schrijf de tweede letter op.
+      </div>
+
+    </section>
+
+    <div class="divider"></div>
+
+
+    <!-- LETTER 3 -->
+
+    <section class="video-card">
+
+      <div class="letter-number">
+        🔦 LETTER 3 VAN 6
+      </div>
+
+      <video
+        controls
+        playsinline
+        preload="metadata"
+      >
+        <source src="morse-letter-3.mp4" type="video/mp4">
+        Je browser kan deze video niet afspelen.
+      </video>
+
+      <div class="instruction">
+        Schrijf de derde letter op.
+      </div>
+
+    </section>
+
+    <div class="divider"></div>
+
+
+    <!-- LETTER 4 -->
+
+    <section class="video-card">
+
+      <div class="letter-number">
+        🔦 LETTER 4 VAN 6
+      </div>
+
+      <video
+        controls
+        playsinline
+        preload="metadata"
+      >
+        <source src="morse-letter-4.mp4" type="video/mp4">
+        Je browser kan deze video niet afspelen.
+      </video>
+
+      <div class="instruction">
+        Schrijf de vierde letter op.
+      </div>
+
+    </section>
+
+    <div class="divider"></div>
+
+
+    <!-- LETTER 5 -->
+
+    <section class="video-card">
+
+      <div class="letter-number">
+        🔦 LETTER 5 VAN 6
+      </div>
+
+      <video
+        controls
+        playsinline
+        preload="metadata"
+      >
+        <source src="morse-letter-5.mp4" type="video/mp4">
+        Je browser kan deze video niet afspelen.
+      </video>
+
+      <div class="instruction">
+        Schrijf de vijfde letter op.
+      </div>
+
+    </section>
+
+    <div class="divider"></div>
+
+
+    <!-- LETTER 6 -->
+
+    <section class="video-card">
+
+      <div class="letter-number">
+        🔦 LETTER 6 VAN 6
+      </div>
+
+      <video
+        controls
+        playsinline
+        preload="metadata"
+      >
+        <source src="morse-letter-6.mp4" type="video/mp4">
+        Je browser kan deze video niet afspelen.
+      </video>
+
+      <div class="instruction">
+        Schrijf ook de laatste letter op.
+      </div>
+
+    </section>
+
+
+    <section class="final-card">
+
+      <h2>
+        🔐 DE GEHEIME LOCATIE
+      </h2>
+
+      <p>
+        Hebben jullie alle zes de letters?
+        <br><br>
+
+        Zet ze hieronder in precies dezelfde volgorde.
+        <br>
+        Samen vormen ze de plek waar
+        <strong>de pakjes op jullie wachten...</strong>
+      </p>
+
+      <div class="answer-boxes">
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+      </div>
+
+    </section>
+
+
+    <div class="footer">
+      🎩 Dit is jullie laatste aanwijzing... Veel succes!
+      <br>
+      – Sinterklaas &amp; zijn Pieten
+    </div>
+
+  </main>
+
+</body>
+</html>
