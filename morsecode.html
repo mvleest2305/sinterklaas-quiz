@@ -73,61 +73,7 @@
       margin-bottom: 16px;
     }
 
-    .intro-card {
-      background:
-        linear-gradient(
-          rgba(255,244,210,.94),
-          rgba(244,215,154,.94)
-        );
-
-      border: 3px solid #d5a12b;
-      border-radius: 22px;
-
-      padding: 24px 17px;
-
-      box-shadow: 0 10px 28px rgba(0,0,0,.45);
-
-      margin-bottom: 18px;
-    }
-
-    .intro-icon {
-      font-size: 48px;
-      margin-bottom: 8px;
-    }
-
-    .intro-card h1 {
-      margin: 0 0 14px;
-
-      color: #8d1022;
-
-      font-size: clamp(25px, 7vw, 36px);
-      line-height: 1.15;
-    }
-
-    .intro-card p {
-      margin: 0;
-
-      font-size: 18px;
-      line-height: 1.5;
-    }
-
-    .warning {
-      margin-top: 17px;
-
-      padding: 13px;
-
-      background: rgba(141,16,34,.08);
-
-      border: 2px dashed #8d1022;
-      border-radius: 13px;
-
-      color: #7b1220;
-
-      font-size: 15px;
-      line-height: 1.4;
-      font-weight: bold;
-    }
-
+    .intro-card,
     .video-card {
       background:
         linear-gradient(
@@ -138,28 +84,61 @@
       border: 3px solid #d5a12b;
       border-radius: 22px;
 
+      box-shadow: 0 10px 28px rgba(0,0,0,.42);
+    }
+
+    .intro-card {
+      padding: 24px 17px;
+      margin-bottom: 18px;
+    }
+
+    .intro-icon {
+      font-size: 48px;
+      margin-bottom: 8px;
+    }
+
+    .intro-card h1 {
+      margin: 0 0 14px;
+      color: #8d1022;
+      font-size: clamp(25px, 7vw, 36px);
+      line-height: 1.15;
+    }
+
+    .intro-card p {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .warning {
+      margin-top: 17px;
+      padding: 13px;
+
+      background: rgba(141,16,34,.08);
+      border: 2px dashed #8d1022;
+      border-radius: 13px;
+
+      color: #7b1220;
+      font-size: 15px;
+      line-height: 1.4;
+      font-weight: bold;
+    }
+
+    .video-card {
       padding: 17px;
-
-      box-shadow: 0 9px 24px rgba(0,0,0,.40);
-
       margin-bottom: 20px;
     }
 
     .letter-number {
       display: inline-block;
 
-      background: linear-gradient(
-        #a9142b,
-        #840c1f
-      );
-
+      background: linear-gradient(#a9142b, #840c1f);
       color: white;
 
       border: 2px solid #d7a62e;
       border-radius: 999px;
 
       padding: 8px 17px;
-
       margin-bottom: 13px;
 
       font-family: Arial, Helvetica, sans-serif;
@@ -168,18 +147,60 @@
       letter-spacing: 1px;
     }
 
-    video {
-      display: block;
-
+    .video-wrap {
+      position: relative;
       width: 100%;
-      height: auto;
+      overflow: hidden;
+
+      background: #000;
 
       border: 3px solid #102f59;
       border-radius: 14px;
 
-      background: #000;
-
       box-shadow: 0 5px 15px rgba(0,0,0,.25);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #000;
+    }
+
+    .play-button {
+      width: 100%;
+
+      margin-top: 12px;
+      padding: 15px 10px;
+
+      border: 3px solid #d7a62e;
+      border-radius: 14px;
+
+      background: linear-gradient(
+        #173f70,
+        #0b284c
+      );
+
+      color: white;
+
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+
+      cursor: pointer;
+
+      box-shadow: 0 5px 12px rgba(0,0,0,.22);
+    }
+
+    .play-button:active {
+      transform: translateY(2px);
+    }
+
+    .play-button.playing {
+      background: linear-gradient(
+        #8d1022,
+        #650815
+      );
     }
 
     .instruction {
@@ -225,15 +246,12 @@
 
     .final-card h2 {
       margin: 0 0 12px;
-
       color: #ffd76a;
-
       font-size: 26px;
     }
 
     .final-card p {
       margin: 0;
-
       font-size: 17px;
       line-height: 1.5;
     }
@@ -242,7 +260,6 @@
       display: flex;
       justify-content: center;
       gap: 7px;
-
       margin-top: 18px;
     }
 
@@ -267,29 +284,6 @@
       letter-spacing: 1px;
 
       text-shadow: 0 2px 5px rgba(0,0,0,.9);
-    }
-
-    @media (min-width: 700px) {
-      body {
-        padding: 25px;
-      }
-
-      .top {
-        font-size: 15px;
-        letter-spacing: 3px;
-      }
-
-      .intro-card {
-        padding: 30px 25px;
-      }
-
-      .video-card {
-        padding: 22px;
-      }
-
-      .instruction {
-        font-size: 17px;
-      }
     }
   </style>
 </head>
@@ -325,24 +319,24 @@
         <strong>6 geheime morsesignalen</strong>.
         <br><br>
 
-        Bekijk ze één voor één
-        en gebruik het morsecode-alfabet
-        uit de envelop om iedere letter te ontcijferen.
+        Bekijk ze één voor één en gebruik
+        het morsecode-alfabet uit de envelop
+        om iedere letter te ontcijferen.
       </p>
 
       <div class="warning">
         ⚠️ BELANGRIJK
         <br><br>
-        Begin bij LETTER 1 en werk daarna
+
+        Begin bij LETTER 1 en werk
         in de juiste volgorde naar LETTER 6.
         <br><br>
+
         Schrijf na iedere video precies één letter op.
       </div>
 
     </section>
 
-
-    <!-- LETTER 1 -->
 
     <section class="video-card">
 
@@ -350,14 +344,24 @@
         🔦 LETTER 1 VAN 6
       </div>
 
-      <video
-        controls
-        playsinline
-        preload="metadata"
+      <div class="video-wrap">
+        <video
+          id="video1"
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          disablepictureinpicture
+        >
+          <source src="morse-letter-1.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button
+        class="play-button"
+        onclick="playSignal('video1', this)"
       >
-        <source src="morse-letter-1.mp4" type="video/mp4">
-        Je browser kan deze video niet afspelen.
-      </video>
+        ▶ SPEEL SIGNAAL 1
+      </button>
 
       <div class="instruction">
         Ontcijfer deze letter voordat je verdergaat.
@@ -368,22 +372,30 @@
     <div class="divider"></div>
 
 
-    <!-- LETTER 2 -->
-
     <section class="video-card">
 
       <div class="letter-number">
         🔦 LETTER 2 VAN 6
       </div>
 
-      <video
-        controls
-        playsinline
-        preload="metadata"
+      <div class="video-wrap">
+        <video
+          id="video2"
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          disablepictureinpicture
+        >
+          <source src="morse-letter-2.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button
+        class="play-button"
+        onclick="playSignal('video2', this)"
       >
-        <source src="morse-letter-2.mp4" type="video/mp4">
-        Je browser kan deze video niet afspelen.
-      </video>
+        ▶ SPEEL SIGNAAL 2
+      </button>
 
       <div class="instruction">
         Schrijf de tweede letter op.
@@ -394,22 +406,30 @@
     <div class="divider"></div>
 
 
-    <!-- LETTER 3 -->
-
     <section class="video-card">
 
       <div class="letter-number">
         🔦 LETTER 3 VAN 6
       </div>
 
-      <video
-        controls
-        playsinline
-        preload="metadata"
+      <div class="video-wrap">
+        <video
+          id="video3"
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          disablepictureinpicture
+        >
+          <source src="morse-letter-3.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button
+        class="play-button"
+        onclick="playSignal('video3', this)"
       >
-        <source src="morse-letter-3.mp4" type="video/mp4">
-        Je browser kan deze video niet afspelen.
-      </video>
+        ▶ SPEEL SIGNAAL 3
+      </button>
 
       <div class="instruction">
         Schrijf de derde letter op.
@@ -420,22 +440,30 @@
     <div class="divider"></div>
 
 
-    <!-- LETTER 4 -->
-
     <section class="video-card">
 
       <div class="letter-number">
         🔦 LETTER 4 VAN 6
       </div>
 
-      <video
-        controls
-        playsinline
-        preload="metadata"
+      <div class="video-wrap">
+        <video
+          id="video4"
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          disablepictureinpicture
+        >
+          <source src="morse-letter-4.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button
+        class="play-button"
+        onclick="playSignal('video4', this)"
       >
-        <source src="morse-letter-4.mp4" type="video/mp4">
-        Je browser kan deze video niet afspelen.
-      </video>
+        ▶ SPEEL SIGNAAL 4
+      </button>
 
       <div class="instruction">
         Schrijf de vierde letter op.
@@ -446,22 +474,30 @@
     <div class="divider"></div>
 
 
-    <!-- LETTER 5 -->
-
     <section class="video-card">
 
       <div class="letter-number">
         🔦 LETTER 5 VAN 6
       </div>
 
-      <video
-        controls
-        playsinline
-        preload="metadata"
+      <div class="video-wrap">
+        <video
+          id="video5"
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          disablepictureinpicture
+        >
+          <source src="morse-letter-5.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button
+        class="play-button"
+        onclick="playSignal('video5', this)"
       >
-        <source src="morse-letter-5.mp4" type="video/mp4">
-        Je browser kan deze video niet afspelen.
-      </video>
+        ▶ SPEEL SIGNAAL 5
+      </button>
 
       <div class="instruction">
         Schrijf de vijfde letter op.
@@ -472,22 +508,30 @@
     <div class="divider"></div>
 
 
-    <!-- LETTER 6 -->
-
     <section class="video-card">
 
       <div class="letter-number">
         🔦 LETTER 6 VAN 6
       </div>
 
-      <video
-        controls
-        playsinline
-        preload="metadata"
+      <div class="video-wrap">
+        <video
+          id="video6"
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          disablepictureinpicture
+        >
+          <source src="morse-letter-6.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button
+        class="play-button"
+        onclick="playSignal('video6', this)"
       >
-        <source src="morse-letter-6.mp4" type="video/mp4">
-        Je browser kan deze video niet afspelen.
-      </video>
+        ▶ SPEEL SIGNAAL 6
+      </button>
 
       <div class="instruction">
         Schrijf ook de laatste letter op.
@@ -506,8 +550,9 @@
         Hebben jullie alle zes de letters?
         <br><br>
 
-        Zet ze hieronder in precies dezelfde volgorde.
-        <br>
+        Zet ze in precies dezelfde volgorde.
+        <br><br>
+
         Samen vormen ze de plek waar
         <strong>de pakjes op jullie wachten...</strong>
       </p>
@@ -531,6 +576,46 @@
     </div>
 
   </main>
+
+
+  <script>
+    function playSignal(videoId, button) {
+
+      const videos = document.querySelectorAll("video");
+      const buttons = document.querySelectorAll(".play-button");
+
+      videos.forEach(function(video) {
+        video.pause();
+      });
+
+      buttons.forEach(function(btn) {
+        btn.classList.remove("playing");
+
+        const number = btn.innerText.match(/\d+/);
+
+        if (number) {
+          btn.innerText = "▶ SPEEL SIGNAAL " + number[0];
+        }
+      });
+
+      const video = document.getElementById(videoId);
+
+      video.currentTime = 0;
+
+      button.classList.add("playing");
+      button.innerText = "🔦 SIGNAAL SPEELT...";
+
+      video.play();
+
+      video.onended = function() {
+
+        const number = videoId.replace("video", "");
+
+        button.classList.remove("playing");
+        button.innerText = "↻ SPEEL SIGNAAL " + number + " OPNIEUW";
+      };
+    }
+  </script>
 
 </body>
 </html>
