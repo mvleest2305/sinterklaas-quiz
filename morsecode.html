@@ -19,6 +19,7 @@
 
     body {
       min-height: 100vh;
+
       font-family: Georgia, "Times New Roman", serif;
       color: #4a2118;
 
@@ -35,26 +36,33 @@
     .page {
       width: 100%;
       max-width: 650px;
+
       margin: 0 auto;
+
       text-align: center;
     }
 
     .top {
       color: #ffd76a;
+
       font-size: 12px;
       font-weight: bold;
       letter-spacing: 2px;
+
       margin: 10px 0 12px;
+
       text-shadow: 0 2px 5px rgba(0,0,0,.8);
     }
 
     .title {
-      background: linear-gradient(
-        rgba(183,25,46,.97),
-        rgba(125,13,29,.97)
-      );
+      background:
+        linear-gradient(
+          rgba(183,25,46,.97),
+          rgba(125,13,29,.97)
+        );
 
       color: #fff7dd;
+
       border: 3px solid #d9a62e;
       border-radius: 20px;
 
@@ -75,6 +83,7 @@
 
     .intro-card,
     .video-card {
+
       background:
         linear-gradient(
           rgba(255,244,210,.96),
@@ -84,41 +93,51 @@
       border: 3px solid #d5a12b;
       border-radius: 22px;
 
-      box-shadow: 0 10px 28px rgba(0,0,0,.42);
+      box-shadow:
+        0 10px 28px rgba(0,0,0,.42);
     }
 
     .intro-card {
       padding: 24px 17px;
+
       margin-bottom: 18px;
     }
 
     .intro-icon {
       font-size: 48px;
+
       margin-bottom: 8px;
     }
 
     .intro-card h1 {
       margin: 0 0 14px;
+
       color: #8d1022;
+
       font-size: clamp(25px, 7vw, 36px);
       line-height: 1.15;
     }
 
     .intro-card p {
       margin: 0;
+
       font-size: 18px;
       line-height: 1.5;
     }
 
     .warning {
       margin-top: 17px;
+
       padding: 13px;
 
-      background: rgba(141,16,34,.08);
+      background:
+        rgba(141,16,34,.08);
+
       border: 2px dashed #8d1022;
       border-radius: 13px;
 
       color: #7b1220;
+
       font-size: 15px;
       line-height: 1.4;
       font-weight: bold;
@@ -126,16 +145,18 @@
 
     .video-card {
       padding: 17px;
+
       margin-bottom: 20px;
     }
 
-    .letter-number {
+    .signal-number {
       display: inline-block;
 
-      background: linear-gradient(
-        #a9142b,
-        #840c1f
-      );
+      background:
+        linear-gradient(
+          #a9142b,
+          #840c1f
+        );
 
       color: white;
 
@@ -143,9 +164,11 @@
       border-radius: 999px;
 
       padding: 8px 17px;
+
       margin-bottom: 13px;
 
       font-family: Arial, Helvetica, sans-serif;
+
       font-size: 17px;
       font-weight: 900;
       letter-spacing: 1px;
@@ -153,6 +176,7 @@
 
     .video-wrap {
       width: 100%;
+
       overflow: hidden;
 
       background: #000;
@@ -160,13 +184,16 @@
       border: 3px solid #102f59;
       border-radius: 14px;
 
-      box-shadow: 0 5px 15px rgba(0,0,0,.25);
+      box-shadow:
+        0 5px 15px rgba(0,0,0,.25);
     }
 
     video {
       display: block;
+
       width: 100%;
       height: auto;
+
       background: #000;
     }
 
@@ -174,25 +201,32 @@
       width: 100%;
 
       margin-top: 12px;
+
       padding: 15px 10px;
 
       border: 3px solid #d7a62e;
       border-radius: 14px;
 
-      background: linear-gradient(
-        #173f70,
-        #0b284c
-      );
+      background:
+        linear-gradient(
+          #173f70,
+          #0b284c
+        );
 
       color: white;
 
-      font-family: Arial, Helvetica, sans-serif;
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
       font-size: 19px;
       font-weight: 900;
 
       cursor: pointer;
 
-      box-shadow: 0 5px 12px rgba(0,0,0,.22);
+      box-shadow:
+        0 5px 12px rgba(0,0,0,.22);
     }
 
     .play-button:active {
@@ -200,10 +234,12 @@
     }
 
     .play-button.playing {
-      background: linear-gradient(
-        #8d1022,
-        #650815
-      );
+
+      background:
+        linear-gradient(
+          #8d1022,
+          #650815
+        );
     }
 
     .instruction {
@@ -216,445 +252,832 @@
       font-weight: bold;
     }
 
+    .letter-input {
+      width: 64px;
+      height: 54px;
+
+      margin-top: 12px;
+
+      border: 3px solid #8d1022;
+      border-radius: 10px;
+
+      background: #fff8df;
+
+      color: #102f59;
+
+      text-align: center;
+
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+      font-size: 30px;
+      font-weight: 900;
+
+      text-transform: uppercase;
+    }
+
     .divider {
-      margin: 5px auto 20px;
+      margin:
+        5px auto
+        20px;
+
       width: 60%;
       height: 2px;
 
-      background: linear-gradient(
-        to right,
-        transparent,
-        #d7a62e,
-        transparent
-      );
+      background:
+        linear-gradient(
+          to right,
+          transparent,
+          #d7a62e,
+          transparent
+        );
     }
 
-    .final-card {
-      background: linear-gradient(
-        rgba(16,47,89,.97),
-        rgba(5,24,49,.97)
-      );
+    .all-letters-card {
+
+      background:
+        linear-gradient(
+          rgba(141,16,34,.97),
+          rgba(94,8,24,.97)
+        );
 
       color: white;
 
       border: 3px solid #d7a62e;
       border-radius: 22px;
 
-      padding: 22px 17px;
+      padding: 22px 15px;
 
-      margin: 6px 0 20px;
+      margin:
+        10px 0
+        20px;
 
-      box-shadow: 0 10px 28px rgba(0,0,0,.45);
+      box-shadow:
+        0 10px 28px rgba(0,0,0,.45);
     }
 
-    .final-card h2 {
-      margin: 0 0 12px;
+    .all-letters-card h2 {
+      margin:
+        0 0
+        10px;
+
       color: #ffd76a;
-      font-size: 26px;
+
+      font-size: 25px;
     }
 
-    .final-card p {
-      margin: 0;
-      font-size: 17px;
-      line-height: 1.5;
+    .all-letters-card p {
+
+      margin:
+        0 0
+        17px;
+
+      font-size: 16px;
+      line-height: 1.45;
     }
 
-    .answer-boxes {
+    .collected-letters {
       display: flex;
+
+      flex-wrap: wrap;
+
       justify-content: center;
+
       gap: 7px;
-      margin-top: 18px;
     }
 
-    .answer-box {
-      width: 39px;
-      height: 45px;
+    .collected-box {
+      width: 36px;
+      height: 42px;
+
+      display: flex;
+
+      justify-content: center;
+      align-items: center;
 
       background: #fff7dd;
 
       border: 2px solid #d7a62e;
       border-radius: 7px;
 
-      box-shadow: inset 0 0 7px rgba(0,0,0,.12);
+      color: #102f59;
+
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+      font-size: 23px;
+      font-weight: 900;
+
+      box-shadow:
+        inset 0 0 7px rgba(0,0,0,.12);
+    }
+
+    .final-card {
+
+      background:
+        linear-gradient(
+          rgba(16,47,89,.98),
+          rgba(5,24,49,.98)
+        );
+
+      color: white;
+
+      border: 3px solid #d7a62e;
+      border-radius: 22px;
+
+      padding: 24px 15px;
+
+      margin:
+        6px 0
+        20px;
+
+      box-shadow:
+        0 10px 28px rgba(0,0,0,.45);
+    }
+
+    .final-card h2 {
+
+      margin:
+        0 0
+        12px;
+
+      color: #ffd76a;
+
+      font-size: 27px;
+    }
+
+    .final-card p {
+
+      margin:
+        0;
+
+      font-size: 17px;
+      line-height: 1.5;
+    }
+
+    .word-pattern {
+
+      display: flex;
+
+      justify-content: center;
+      align-items: center;
+
+      flex-wrap: wrap;
+
+      gap: 12px;
+
+      margin-top: 22px;
+    }
+
+    .word {
+      display: flex;
+
+      gap: 4px;
+    }
+
+    .answer-box {
+
+      width: 27px;
+      height: 38px;
+
+      background: #fff7dd;
+
+      border:
+        2px solid
+        #d7a62e;
+
+      border-radius: 5px;
+
+      box-shadow:
+        inset 0 0 7px
+        rgba(0,0,0,.12);
+    }
+
+    .final-hint {
+
+      margin-top: 18px;
+
+      padding: 12px;
+
+      border:
+        2px dashed
+        #d7a62e;
+
+      border-radius: 12px;
+
+      color: #ffd76a;
+
+      font-size: 14px;
+      line-height: 1.4;
+
+      font-weight: bold;
     }
 
     .footer {
+
       color: #f4d788;
 
-      margin: 17px 0 25px;
+      margin:
+        17px 0
+        25px;
 
       font-size: 12px;
       letter-spacing: 1px;
 
-      text-shadow: 0 2px 5px rgba(0,0,0,.9);
+      text-shadow:
+        0 2px 5px
+        rgba(0,0,0,.9);
     }
+
+
+    @media (min-width: 700px) {
+
+      body {
+        padding: 25px;
+      }
+
+      .top {
+        font-size: 15px;
+        letter-spacing: 3px;
+      }
+
+      .video-card {
+        padding: 22px;
+      }
+
+      .instruction {
+        font-size: 17px;
+      }
+    }
+
   </style>
 </head>
 
+
 <body>
 
-  <main class="page">
+<main class="page">
 
-    <div class="top">
-      DE GROTE SINTERKLAAS QUIZ
+
+  <div class="top">
+    DE GROTE SINTERKLAAS QUIZ
+  </div>
+
+
+  <div class="title">
+    🔦 MORSECODE<br>
+    MYSTERY 🔦
+  </div>
+
+
+  <section class="intro-card">
+
+    <div class="intro-icon">
+      🕵️
     </div>
 
-    <div class="title">
-      🔦 MORSECODE<br>
-      MYSTERY 🔦
-    </div>
+    <h1>
+      De allerlaatste uitdaging
+    </h1>
 
-    <section class="intro-card">
+    <p>
 
-      <div class="intro-icon">
-        🕵️
-      </div>
+      Jullie zijn bijna bij de pakjes...
 
-      <h1>
-        De allerlaatste uitdaging
-      </h1>
+      <br><br>
 
-      <p>
-        Jullie zijn bijna bij de pakjes...
-        <br><br>
+      Hieronder staan
+      <strong>14 geheime morsesignalen</strong>.
 
-        Hieronder staan
-        <strong>6 geheime morsesignalen</strong>.
-        <br><br>
+      <br><br>
 
-        Bekijk én beluister ze één voor één.
-        Gebruik daarna het morsecode-alfabet
-        uit de envelop om iedere letter te ontcijferen.
-      </p>
+      Bekijk én beluister
+      ieder signaal zorgvuldig.
 
-      <div class="warning">
-        ⚠️ BELANGRIJK
-        <br><br>
+      <br><br>
 
-        Kort signaal = PUNT
-        <br>
-        Lang signaal = STREEP
-        <br><br>
+      Gebruik het morsecode-alfabet
+      uit de envelop om van ieder
+      signaal één letter te maken.
 
-        Begin bij LETTER 1 en werk
-        in de juiste volgorde naar LETTER 6.
-        <br><br>
+    </p>
 
-        Schrijf na ieder signaal precies één letter op.
-      </div>
 
-    </section>
+    <div class="warning">
 
+      ⚠️ BELANGRIJK
 
-    <!-- LETTER 1 -->
+      <br><br>
 
-    <section class="video-card">
-
-      <div class="letter-number">
-        🔦 LETTER 1 VAN 6
-      </div>
-
-      <div class="video-wrap">
-        <video
-          id="video1"
-          playsinline
-          webkit-playsinline
-          preload="metadata"
-          disablepictureinpicture
-        >
-          <source src="morse-letter-1-synchroon.mp4" type="video/mp4">
-        </video>
-      </div>
-
-      <button
-        class="play-button"
-        onclick="playSignal('video1', this)"
-      >
-        ▶ SPEEL SIGNAAL 1
-      </button>
-
-      <div class="instruction">
-        Ontcijfer deze letter voordat je verdergaat.
-      </div>
-
-    </section>
-
-    <div class="divider"></div>
-
-
-    <!-- LETTER 2 -->
-
-    <section class="video-card">
-
-      <div class="letter-number">
-        🔦 LETTER 2 VAN 6
-      </div>
-
-      <div class="video-wrap">
-        <video
-          id="video2"
-          playsinline
-          webkit-playsinline
-          preload="metadata"
-          disablepictureinpicture
-        >
-          <source src="morse-letter-2-synchroon.mp4" type="video/mp4">
-        </video>
-      </div>
-
-      <button
-        class="play-button"
-        onclick="playSignal('video2', this)"
-      >
-        ▶ SPEEL SIGNAAL 2
-      </button>
-
-      <div class="instruction">
-        Schrijf de tweede letter op.
-      </div>
-
-    </section>
-
-    <div class="divider"></div>
-
-
-    <!-- LETTER 3 -->
-
-    <section class="video-card">
-
-      <div class="letter-number">
-        🔦 LETTER 3 VAN 6
-      </div>
-
-      <div class="video-wrap">
-        <video
-          id="video3"
-          playsinline
-          webkit-playsinline
-          preload="metadata"
-          disablepictureinpicture
-        >
-          <source src="morse-letter-3-synchroon.mp4" type="video/mp4">
-        </video>
-      </div>
-
-      <button
-        class="play-button"
-        onclick="playSignal('video3', this)"
-      >
-        ▶ SPEEL SIGNAAL 3
-      </button>
-
-      <div class="instruction">
-        Schrijf de derde letter op.
-      </div>
-
-    </section>
-
-    <div class="divider"></div>
-
-
-    <!-- LETTER 4 -->
-
-    <section class="video-card">
-
-      <div class="letter-number">
-        🔦 LETTER 4 VAN 6
-      </div>
-
-      <div class="video-wrap">
-        <video
-          id="video4"
-          playsinline
-          webkit-playsinline
-          preload="metadata"
-          disablepictureinpicture
-        >
-          <source src="morse-letter-4-synchroon.mp4" type="video/mp4">
-        </video>
-      </div>
-
-      <button
-        class="play-button"
-        onclick="playSignal('video4', this)"
-      >
-        ▶ SPEEL SIGNAAL 4
-      </button>
-
-      <div class="instruction">
-        Schrijf de vierde letter op.
-      </div>
-
-    </section>
-
-    <div class="divider"></div>
-
-
-    <!-- LETTER 5 -->
-
-    <section class="video-card">
-
-      <div class="letter-number">
-        🔦 LETTER 5 VAN 6
-      </div>
-
-      <div class="video-wrap">
-        <video
-          id="video5"
-          playsinline
-          webkit-playsinline
-          preload="metadata"
-          disablepictureinpicture
-        >
-          <source src="morse-letter-5-synchroon.mp4" type="video/mp4">
-        </video>
-      </div>
-
-      <button
-        class="play-button"
-        onclick="playSignal('video5', this)"
-      >
-        ▶ SPEEL SIGNAAL 5
-      </button>
-
-      <div class="instruction">
-        Schrijf de vijfde letter op.
-      </div>
-
-    </section>
-
-    <div class="divider"></div>
-
-
-    <!-- LETTER 6 -->
-
-    <section class="video-card">
-
-      <div class="letter-number">
-        🔦 LETTER 6 VAN 6
-      </div>
-
-      <div class="video-wrap">
-        <video
-          id="video6"
-          playsinline
-          webkit-playsinline
-          preload="metadata"
-          disablepictureinpicture
-        >
-          <source src="morse-letter-6-synchroon.mp4" type="video/mp4">
-        </video>
-      </div>
-
-      <button
-        class="play-button"
-        onclick="playSignal('video6', this)"
-      >
-        ▶ SPEEL SIGNAAL 6
-      </button>
-
-      <div class="instruction">
-        Schrijf ook de laatste letter op.
-      </div>
-
-    </section>
-
-
-    <!-- EINDE -->
-
-    <section class="final-card">
-
-      <h2>
-        🔐 DE GEHEIME LOCATIE
-      </h2>
-
-      <p>
-        Hebben jullie alle zes de letters?
-        <br><br>
-
-        Zet ze in precies dezelfde volgorde.
-        <br><br>
-
-        Samen vormen ze de plek waar
-        <strong>de pakjes op jullie wachten...</strong>
-      </p>
-
-      <div class="answer-boxes">
-        <div class="answer-box"></div>
-        <div class="answer-box"></div>
-        <div class="answer-box"></div>
-        <div class="answer-box"></div>
-        <div class="answer-box"></div>
-        <div class="answer-box"></div>
-      </div>
-
-    </section>
-
-
-    <div class="footer">
-      🎩 Dit is jullie laatste aanwijzing... Veel succes!
+      Kort signaal = PUNT
       <br>
-      – Sinterklaas &amp; zijn Pieten
+      Lang signaal = STREEP
+
+      <br><br>
+
+      De letters staan
+      <strong>NIET in de juiste volgorde.</strong>
+
+      <br><br>
+
+      Schrijf na ieder signaal
+      de gevonden letter op.
+
     </div>
 
-  </main>
+  </section>
 
 
-  <script>
-    function playSignal(videoId, button) {
+  <div id="signals"></div>
 
-      const videos = document.querySelectorAll("video");
-      const buttons = document.querySelectorAll(".play-button");
 
-      /*
-        Stop eerst alle andere video's.
-      */
-      videos.forEach(function(video) {
-        video.pause();
-        video.currentTime = 0;
-      });
+  <section class="all-letters-card">
 
-      /*
-        Zet alle knoppen terug naar hun normale status.
-      */
-      buttons.forEach(function(btn, index) {
-        btn.classList.remove("playing");
-        btn.innerText = "▶ SPEEL SIGNAAL " + (index + 1);
-      });
+    <h2>
+      🔤 JULLIE 14 LETTERS
+    </h2>
 
-      /*
-        Start het gekozen signaal vanaf het begin.
-      */
-      const video = document.getElementById(videoId);
+    <p>
+      Controleer of jullie
+      alle signalen hebben ontcijferd.
+    </p>
 
-      video.currentTime = 0;
+    <div
+      class="collected-letters"
+      id="collectedLetters"
+    >
 
-      button.classList.add("playing");
-      button.innerText = "🔦 SIGNAAL SPEELT...";
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
 
-      const playPromise = video.play();
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
+      <div class="collected-box"></div>
 
-      if (playPromise !== undefined) {
-        playPromise.catch(function() {
-          button.classList.remove("playing");
-          button.innerText = "▶ SPEEL SIGNAAL";
-        });
+    </div>
+
+  </section>
+
+
+  <section class="final-card">
+
+    <h2>
+      🔐 DE LAATSTE PUZZEL
+    </h2>
+
+    <p>
+
+      Jullie hebben nu
+      <strong>14 losse letters</strong>.
+
+      <br><br>
+
+      Maar Sint heeft ze
+      expres door elkaar gehusseld.
+
+      <br><br>
+
+      Zet de letters in
+      de juiste volgorde.
+
+      <br><br>
+
+      Samen vormen ze
+      <strong>één geheime boodschap</strong>
+      die vertelt waar de pakjes
+      op jullie wachten...
+
+    </p>
+
+
+    <div class="word-pattern">
+
+      <!-- woord 1: 4 letters -->
+
+      <div class="word">
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+      </div>
+
+
+      <!-- woord 2: 2 letters -->
+
+      <div class="word">
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+      </div>
+
+
+      <!-- woord 3: 2 letters -->
+
+      <div class="word">
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+      </div>
+
+
+      <!-- woord 4: 6 letters -->
+
+      <div class="word">
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+        <div class="answer-box"></div>
+      </div>
+
+    </div>
+
+
+    <div class="final-hint">
+
+      💡 HINT VAN SINT
+
+      <br><br>
+
+      De geheime boodschap bestaat uit:
+
+      <br><br>
+
+      <strong>
+        4 letters &nbsp;–&nbsp;
+        2 letters &nbsp;–&nbsp;
+        2 letters &nbsp;–&nbsp;
+        6 letters
+      </strong>
+
+    </div>
+
+  </section>
+
+
+  <div class="footer">
+
+    🎩 Dit is jullie allerlaatste aanwijzing...
+
+    <br>
+
+    Hussel slim en geef niet te snel op!
+
+    <br>
+
+    – Sinterklaas &amp; zijn Pieten
+
+  </div>
+
+
+</main>
+
+
+
+<script>
+
+  /*
+    VASTE GEHUSSELDE VOLGORDE
+
+    De originele bestanden blijven
+    morse-letter-1 t/m 14.
+
+    De speler ziet uitsluitend
+    SIGNAAL 1 t/m 14.
+
+    Presentatievolgorde:
+
+    10, 4, 9, 3, 12, 1, 8,
+    13, 5, 7, 6, 11, 14, 2
+  */
+
+
+  const signalOrder = [
+
+    10,
+    4,
+    9,
+    3,
+    12,
+    1,
+    8,
+    13,
+    5,
+    7,
+    6,
+    11,
+    14,
+    2
+
+  ];
+
+
+  const container =
+    document.getElementById("signals");
+
+
+  /*
+    Bouw automatisch
+    de 14 signaalkaarten.
+  */
+
+  signalOrder.forEach(
+    function(fileNumber, index) {
+
+      const signalNumber =
+        index + 1;
+
+
+      const card =
+        document.createElement("section");
+
+
+      card.className =
+        "video-card";
+
+
+      card.innerHTML = `
+
+        <div class="signal-number">
+          🔦 SIGNAAL ${signalNumber} VAN 14
+        </div>
+
+
+        <div class="video-wrap">
+
+          <video
+            id="video${signalNumber}"
+            playsinline
+            webkit-playsinline
+            preload="metadata"
+            disablepictureinpicture
+          >
+
+            <source
+              src="morse-letter-${fileNumber}-synchroon.mp4"
+              type="video/mp4"
+            >
+
+          </video>
+
+        </div>
+
+
+        <button
+          class="play-button"
+          data-signal="${signalNumber}"
+          onclick="
+            playSignal(
+              'video${signalNumber}',
+              this
+            )
+          "
+        >
+
+          ▶ SPEEL SIGNAAL ${signalNumber}
+
+        </button>
+
+
+        <div class="instruction">
+
+          Welke letter hoort
+          bij dit morsesignaal?
+
+          <br>
+
+          Schrijf hem hieronder op.
+
+        </div>
+
+
+        <input
+          class="letter-input"
+          id="letter${signalNumber}"
+          type="text"
+          maxlength="1"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="characters"
+          spellcheck="false"
+          aria-label="Letter van signaal ${signalNumber}"
+          oninput="updateLetters()"
+        >
+
+      `;
+
+
+      container.appendChild(card);
+
+
+      if (
+        signalNumber <
+        signalOrder.length
+      ) {
+
+        const divider =
+          document.createElement("div");
+
+        divider.className =
+          "divider";
+
+        container.appendChild(
+          divider
+        );
+
       }
 
-      /*
-        Na afloop verandert de knop in OPNIEUW.
-      */
-      video.onended = function() {
+    }
+  );
 
-        const number = videoId.replace("video", "");
 
-        button.classList.remove("playing");
+
+  /*
+    Speel één signaal.
+
+    Zodra een ander signaal
+    wordt gestart:
+
+    - stopt de vorige video;
+    - springt die terug naar het begin;
+    - worden de knoppen hersteld.
+  */
+
+  function playSignal(
+    videoId,
+    button
+  ) {
+
+    const videos =
+      document.querySelectorAll(
+        "video"
+      );
+
+
+    const buttons =
+      document.querySelectorAll(
+        ".play-button"
+      );
+
+
+    videos.forEach(
+      function(video) {
+
+        video.pause();
+
+        video.currentTime = 0;
+
+      }
+    );
+
+
+    buttons.forEach(
+      function(btn) {
+
+        const number =
+          btn.dataset.signal;
+
+        btn.classList.remove(
+          "playing"
+        );
+
+        btn.innerText =
+          "▶ SPEEL SIGNAAL " +
+          number;
+
+      }
+    );
+
+
+    const video =
+      document.getElementById(
+        videoId
+      );
+
+
+    const number =
+      button.dataset.signal;
+
+
+    video.currentTime = 0;
+
+
+    button.classList.add(
+      "playing"
+    );
+
+
+    button.innerText =
+      "🔦 SIGNAAL SPEELT...";
+
+
+    const playPromise =
+      video.play();
+
+
+    if (
+      playPromise !==
+      undefined
+    ) {
+
+      playPromise.catch(
+        function() {
+
+          button.classList.remove(
+            "playing"
+          );
+
+          button.innerText =
+            "▶ SPEEL SIGNAAL " +
+            number;
+
+        }
+      );
+
+    }
+
+
+    video.onended =
+      function() {
+
+        button.classList.remove(
+          "playing"
+        );
 
         button.innerText =
-          "↻ SPEEL SIGNAAL " + number + " OPNIEUW";
+          "↻ SPEEL SIGNAAL " +
+          number +
+          " OPNIEUW";
+
       };
+
+  }
+
+
+
+  /*
+    Kopieer de ingevulde letters
+    automatisch naar het overzicht
+    onderaan.
+
+    De letters worden NIET
+    automatisch gehusseld of opgelost.
+  */
+
+  function updateLetters() {
+
+    const boxes =
+      document.querySelectorAll(
+        ".collected-box"
+      );
+
+
+    for (
+      let i = 1;
+      i <= 14;
+      i++
+    ) {
+
+      const input =
+        document.getElementById(
+          "letter" + i
+        );
+
+
+      let value =
+        input.value
+          .toUpperCase()
+          .replace(
+            /[^A-Z]/g,
+            ""
+          );
+
+
+      input.value =
+        value;
+
+
+      boxes[i - 1].innerText =
+        value;
+
     }
-  </script>
+
+  }
+
+</script>
+
 
 </body>
 </html>
